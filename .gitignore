@@ -1,0 +1,18 @@
+# .NET build output
+bin/
+obj/
+*.user
+.vs/
+.vscode/
+
+# Cấu hình cục bộ có thể chứa mật khẩu – không đưa lên GitHub
+appsettings.Local.json
+*.env
+.env
+
+# Hệ điều hành
+Thumbs.db
+.DS_Store
+
+# File cuc bo chua mat khau tai khoan API
+local/
